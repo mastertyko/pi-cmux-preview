@@ -1,5 +1,5 @@
 /**
- * pi-markdown-preview — lightweight markdown preview via cmux browser.
+ * pi-cmux-preview — lightweight markdown preview via cmux browser.
  *
  * Renders assistant markdown to styled HTML, opens it in a cmux browser
  * split, and takes a screenshot for inline terminal display. No puppeteer,

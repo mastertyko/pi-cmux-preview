@@ -1,5 +1,5 @@
 {
-  "name": "pi-markdown-preview",
+  "name": "pi-cmux-preview",
   "version": "0.1.0",
   "description": "Lightweight markdown preview for pi — renders via cmux browser, zero heavy dependencies",
   "type": "module",
@@ -7,7 +7,7 @@
   "keywords": ["pi-package"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mastertyko/pi-markdown-preview.git"
+    "url": "git+https://github.com/mastertyko/pi-cmux-preview.git"
   },
   "pi": {
     "extensions": ["./index.ts"]

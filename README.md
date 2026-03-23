@@ -1,4 +1,4 @@
-# pi-markdown-preview
+# pi-cmux-preview
 
 Lightweight markdown preview plugin for [pi](https://github.com/gsd-build/gsd-2) — renders assistant responses as styled HTML via cmux browser. Zero heavy dependencies (no puppeteer, no pandoc).
 
@@ -18,7 +18,7 @@ Lightweight markdown preview plugin for [pi](https://github.com/gsd-build/gsd-2)
 ## Install
 
 ```
-/install github:mastertyko/pi-markdown-preview
+/install github:mastertyko/pi-cmux-preview
 ```
 
 ## Commands
@@ -34,7 +34,7 @@ Lightweight markdown preview plugin for [pi](https://github.com/gsd-build/gsd-2)
 
 ## Comparison with pi-markdown-preview (omaclaren)
 
-| | This plugin | omaclaren/pi-markdown-preview |
+| | pi-cmux-preview | omaclaren/pi-markdown-preview |
 |---|---|---|
 | **Browser engine** | cmux (already running) | puppeteer-core (extra dep) |
 | **Markdown→HTML** | Built-in converter | pandoc (external binary) |
